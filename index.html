@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sweet 16 – Maya & Stien</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f0f0f;
+            color: #f5f5f5;
+        }
+
+        .hero {
+            position: relative;
+            height: 85vh;
+            background-image: url('Afbeelding1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.7), #0f0f0f);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            color: #d4af37;
+            font-size: 3rem;
+        }
+
+        .scroll-down {
+            position: absolute;
+            bottom: 30px;
+            color: #d4af37;
+            text-decoration: none;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(8px); }
+        }
+
+        .content {
+            margin: -120px auto 0;
+            max-width: 900px;
+            padding: 80px 30px;
+        }
+
+        .form-section {
+            background: #111;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .form-section h2 {
+            color: #d4af37;
+        }
+
+        .rsvp-form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, select, textarea, button {
+            padding: 12px;
+            border-radius: 6px;
+            border: none;
+        }
+
+        input, select, textarea {
+            background: #1a1a1a;
+            color: white;
+        }
+
+        button {
+            background: #d4af37;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #f1c94a;
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Sweet 16 van Maya & Stien 🎉</h1>
+        <a href="#inschrijven" class="scroll-down">⬇ Inschrijven</a>
+    </div>
+</section>
+
+<section class="content" id="inschrijven">
+    <div class="form-section">
+        <h2>Inschrijven</h2>
+        <p>Laat weten of je erbij bent 💛</p>
+
+        <!-- FORMULIER -->
+        <form class="rsvp-form" method="POST" action="https://script.google.com/macros/s/AKfycbyY4xZr2_fjJB81oLgxBnDuCFGJR7FOS7yau1YH-OCBWw2c-tanDL6SqsjBKdLp3X4dVg/exec">
+            <input type="text" name="naam" placeholder="Naam" required>
+
+            <select name="aanwezig" required>
+                <option value="">Ben je aanwezig?</option>
+                <option value="Ja">Ja 🎉</option>
+                <option value="Nee">Nee</option>
+            </select>
+
+            <select name="leeftijd" required>
+                <option value="">Leeftijd</option>
+                <option value="-16">-16</option>
+                <option value="16+">16+</option>
+                <option value="18+">18+</option>
+            </select>
+
+            <input type="tel" name="telefoon" placeholder="Telefoonnummer" required>
+
+            <button type="submit">Versturen</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
